@@ -3,9 +3,8 @@
 
 using namespace std;
 
-// ==========================================
 // GESTOR DE PROCESOS - LISTA ENLAZADA SIMPLE
-// ==========================================
+
 struct NodoProceso {
     int id;
     string nombre;
