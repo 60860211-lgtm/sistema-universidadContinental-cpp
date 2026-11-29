@@ -48,9 +48,6 @@ struct NodoPila
     NodoPila *siguiente;
 };
 
-// ==========================================
-// VARIABLES GLOBALES
-// ==========================================
 
 Estudiante *listaEstudiantes = NULL;
 
